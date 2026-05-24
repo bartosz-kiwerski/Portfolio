@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #020617;
+    color: #e5e7eb;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    min-height: 100vh;
+    margin: 0;
+    background: radial-gradient(circle at top, rgba(59,130,246,0.18), transparent 24%),
+      radial-gradient(circle at bottom right, rgba(168,85,247,0.12), transparent 20%),
+      linear-gradient(180deg, #020617 0%, #040711 48%, #060a16 100%);
+    color: #e5e7eb;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply rounded-[2rem] border border-white/10 bg-slate-950/70 shadow-2xl shadow-slate-950/30 backdrop-blur-3xl;
+  }
+
+  .glass-panel {
+    @apply rounded-[1.75rem] border border-white/10 bg-slate-900/60 backdrop-blur-2xl;
+  }
+
+  .section-heading {
+    @apply text-3xl md:text-4xl font-bold tracking-tight text-white;
+  }
+
+  .section-subtitle {
+    @apply text-slate-400 text-base md:text-lg;
+  }
+
+  .button-gradient {
+    @apply inline-flex items-center justify-center rounded-full bg-gradient-to-r from-cyan-500 via-blue-500 to-violet-500 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-cyan-500/20 transition duration-300 hover:scale-[1.01];
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
